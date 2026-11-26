@@ -46,7 +46,7 @@
                 <div class="overflow-hidden text-4xl">
                     <div class="w-full gap-4" id="patientList">
                         @if ($pasienSekarang)
-                            <1div class="font-bold text-green-600 flex gap-4 items-center mb-4 active-patient"
+                            <div class="font-bold text-green-600 flex gap-4 items-center mb-4 active-patient"
                                 id="RM{{ $pasienSekarang->kode }}">
                                 <div class="cell p-3 text-center rounded-full">
                                     <span>{{ $pasienSekarang->no_antrian }}</span>
