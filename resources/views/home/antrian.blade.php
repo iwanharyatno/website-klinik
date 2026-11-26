@@ -16,7 +16,7 @@
             <div class="flex p-2 gap-4 ml-auto items-center">
                 <img src="{{ asset('images/logo.png') }}" alt="" class="w-20 h-20">
                 <div class="text-white text-center">
-                    <h1 class="text-6xl font-bold">RUMAH SUNAT NURYANA HUSADA</h1>
+                    <h1 class="text-6xl font-bold">RUMAH SUNAT ARUNA</h1>
                     <p class="text-2xl font-bold">KEBUMEN - BATURRADEN</p>
                 </div>
             </div>
@@ -46,7 +46,7 @@
                 <div class="overflow-hidden text-4xl">
                     <div class="w-full gap-4" id="patientList">
                         @if ($pasienSekarang)
-                            <div class="font-bold text-green-600 flex gap-4 items-center mb-4 active-patient"
+                            <1div class="font-bold text-green-600 flex gap-4 items-center mb-4 active-patient"
                                 id="RM{{ $pasienSekarang->kode }}">
                                 <div class="cell p-3 text-center rounded-full">
                                     <span>{{ $pasienSekarang->no_antrian }}</span>
